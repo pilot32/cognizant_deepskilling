@@ -1,5 +1,6 @@
-public class WordFactory extends DocumentFactory {
+package DesignPatterns.FactoryMethodPatternExample;
 
+public class WordFactory extends DocumentFactory {
     @Override
     public Document createDocument() {
         return new WordDocument();
