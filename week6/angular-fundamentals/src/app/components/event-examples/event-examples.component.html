@@ -1,0 +1,14 @@
+<section style="padding: 20px; margin: 0 0 24px; background: #ffffff; border-radius: 12px;">
+  <h2>Event Examples App</h2>
+  <div style="margin: 20px">
+    <h3>Counter : {{ count }}</h3>
+    <button type="button" (click)="increase()">Increment</button>
+    <button type="button" style="margin-left: 5px" (click)="decrement()">Decrement</button>
+    <br /><br />
+    <button type="button" (click)="sayWelcome('Welcome')">Say welcome</button>
+    <br /><br />
+    <button type="button" (click)="onPress()">Click on me</button>
+    <hr />
+    <app-currency-converter></app-currency-converter>
+  </div>
+</section>

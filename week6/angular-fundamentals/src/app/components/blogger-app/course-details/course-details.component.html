@@ -1,0 +1,9 @@
+<div style="border-left: 5px solid green; padding: 10px; margin-right: 10px;">
+  <h3>Courses</h3>
+  @for (course of courses; track course.id) {
+    <div style="margin-bottom: 10px;">
+      <h4>{{ course.cname }}</h4>
+      <p>{{ course.date }}</p>
+    </div>
+  }
+</div>

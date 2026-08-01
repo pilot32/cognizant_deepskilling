@@ -1,0 +1,24 @@
+pipeline {
+  agent any
+
+  stages {
+    stage('Build Docker Image') {
+      steps {
+        sh 'docker build -t devops-server .'
+      }
+    }
+
+    stage('Run Container') {
+      steps {
+        sh 'docker rm -f devops-server || true'
+        sh 'docker run -d --name devops-server -p 3000:3000 devops-server'
+      }
+    }
+
+    stage('Smoke Test') {
+      steps {
+        sh 'curl http://localhost:3000/'
+      }
+    }
+  }
+}

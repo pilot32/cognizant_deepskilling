@@ -1,0 +1,11 @@
+<section style="padding: 20px; margin: 0 0 24px; background: #ffffff; border-radius: 12px;">
+  <h2>Ticket Booking App</h2>
+  <div style="margin: 100px 0 0;">
+    <app-greeting [isLoggedIn]="isLoggedIn"></app-greeting>
+    @if (isLoggedIn) {
+      <app-logout-button (clicked)="handleLogout()"></app-logout-button>
+    } @else {
+      <app-login-button (clicked)="handleLogin()"></app-login-button>
+    }
+  </div>
+</section>

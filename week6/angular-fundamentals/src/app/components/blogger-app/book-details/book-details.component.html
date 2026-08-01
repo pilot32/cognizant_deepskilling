@@ -1,0 +1,9 @@
+<div style="border-right: 5px solid green; padding: 10px; margin-right: 10px;">
+  <h3>Books</h3>
+  @for (book of books; track book.id) {
+    <div style="margin-bottom: 10px;">
+      <h4>{{ book.bname }}</h4>
+      <p>{{ book.price }}</p>
+    </div>
+  }
+</div>

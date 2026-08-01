@@ -1,0 +1,9 @@
+<section style="padding: 20px; margin: 0 0 24px; background: #ffffff; border-radius: 12px;">
+  <h2>CricketApp</h2>
+  <button type="button" (click)="toggleView()">Toggle View</button>
+  @if (flag) {
+    <app-list-of-players></app-list-of-players>
+  } @else {
+    <app-indian-players></app-indian-players>
+  }
+</section>

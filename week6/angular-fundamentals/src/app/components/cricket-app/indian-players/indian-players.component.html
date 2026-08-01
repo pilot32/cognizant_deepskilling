@@ -1,0 +1,14 @@
+<div>
+  <h3>Indian Players</h3>
+  <app-odd-players [first]="first" [third]="third" [fifth]="fifth"></app-odd-players>
+  <app-even-players [second]="second" [fourth]="fourth" [sixth]="sixth"></app-even-players>
+
+  <hr />
+
+  <h3>List of Indian Players Merged</h3>
+  <ul>
+    @for (player of mergedPlayers; track player) {
+      <li>{{ player }}</li>
+    }
+  </ul>
+</div>

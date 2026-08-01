@@ -1,0 +1,17 @@
+<div>
+  <h3>All Players</h3>
+  <ul>
+    @for (player of players; track player.name) {
+      <li>{{ player.name }} - {{ player.score }}</li>
+    }
+  </ul>
+
+  <hr />
+
+  <h3>Players with score below 70</h3>
+  <ul>
+    @for (player of players70; track player.name) {
+      <li>{{ player.name }} - {{ player.score }}</li>
+    }
+  </ul>
+</div>

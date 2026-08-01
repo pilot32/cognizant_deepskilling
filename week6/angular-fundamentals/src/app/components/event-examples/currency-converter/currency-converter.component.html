@@ -1,0 +1,18 @@
+<div>
+  <h3>Currency Converter</h3>
+  <table>
+    <tr>
+      <td>Amount</td>
+      <td><input type="number" [(ngModel)]="amount" /></td>
+    </tr>
+    <tr>
+      <td>Euro</td>
+      <td><input type="text" [value]="(amount ?? 0) * 80" readonly /></td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <button type="button" (click)="handleSubmit()">Submit</button>
+      </td>
+    </tr>
+  </table>
+</div>
