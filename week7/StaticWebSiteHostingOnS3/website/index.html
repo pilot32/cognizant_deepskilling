@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CloudOps landing page for AWS S3 static website hosting" />
+  <title>Static Website Hosting on S3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="hero">
+    <p class="eyebrow">AWS S3 Static Hosting</p>
+    <h1>Ship a static site with nothing but HTML, CSS, and JS.</h1>
+    <p class="lede">
+      A compact cloud landing page that explains how a public S3 bucket can serve a
+      website directly to the browser.
+    </p>
+    <div class="actions">
+      <a href="#pipeline" class="button primary">View deployment flow</a>
+      <a href="#checklist" class="button secondary">See checklist</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel metrics" aria-label="Static hosting highlights">
+      <article>
+        <span>Origin</span>
+        <strong>S3 bucket</strong>
+      </article>
+      <article>
+        <span>Runtime</span>
+        <strong>Zero server</strong>
+      </article>
+      <article>
+        <span>Delivery</span>
+        <strong>Public endpoint</strong>
+      </article>
+    </section>
+
+    <section class="panel" id="checklist">
+      <h2>Static site checklist</h2>
+      <div class="grid">
+        <article>
+          <h3>index.html</h3>
+          <p>Root entry point for the website.</p>
+        </article>
+        <article>
+          <h3>style.css</h3>
+          <p>Monospace-inspired layout with a dark cloud-control aesthetic.</p>
+        </article>
+        <article>
+          <h3>script.js</h3>
+          <p>Small interactions that keep the page self-contained and live.</p>
+        </article>
+        <article>
+          <h3>images/</h3>
+          <p>Optional static assets for banners, icons, or diagrams.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="pipeline">
+      <h2>Deployment flow</h2>
+      <ol class="steps">
+        <li>Create the S3 bucket in the desired region.</li>
+        <li>Uncheck Block all public access and acknowledge the warning.</li>
+        <li>Upload the static files to the bucket root.</li>
+        <li>Enable Static website hosting and set index.html.</li>
+        <li>Attach a bucket policy that allows public s3:GetObject.</li>
+        <li>Open the bucket website endpoint in a browser.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="panel footer">
+    <p>Built for AWS S3 static hosting practice. No backend required.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
